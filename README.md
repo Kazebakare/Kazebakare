@@ -109,8 +109,8 @@ My mission is to build intelligent, data-driven solutions that solve real-world 
 
 ## 📫 Connect With Me
 
-- LinkedIn: *(Add your LinkedIn profile here)*
-- Email: *(Add your professional email here)*
+- LinkedIn: *https://www.linkedin.com/in/kazeem-bakare-041843213/*
+- Email: *kazeembakare008@gmail.com*
 
 ---
 
